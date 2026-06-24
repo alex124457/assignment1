@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task Manager</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="card">
+    <header class="card__header">
+      <h1>Task Manager</h1>
+      <p class="subtitle">Stay on top of your day, one task at a time.</p>
+    </header>
+
+    <!-- Input Section -->
+    <section class="input-section">
+      <input
+        type="text"
+        id="taskInput"
+        placeholder="What do you need to do?"
+        autocomplete="off"
+      />
+      <button id="addTaskBtn" type="button">Add</button>
+    </section>
+
+    <!-- Progress indicator -->
+    <section class="progress" id="progressSection" hidden>
+      <div class="progress__track">
+        <div class="progress__fill" id="progressFill"></div>
+      </div>
+      <span class="progress__label" id="progressLabel">0 of 0 done</span>
+    </section>
+
+    <!-- Task List Section -->
+    <section class="task-list-section">
+      <ul id="taskList"></ul>
+      <p class="empty-state" id="emptyState">Nothing here yet. Add your first task above.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
